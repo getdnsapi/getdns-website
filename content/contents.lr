@@ -24,14 +24,6 @@ image: stubby.png
 ----
 link: https://dnsprivacy.org/dns_privacy_daemon_-_stubby/
 #### feature ####
-title: Do a Query
-----
-text: Perform DNS queries using the web application that is built using getdns and examine the results displayed.
-----
-image: query-blue.png
-----
-link: query/
-#### feature ####
 title: Fork me on github
 ----
 text: The code repository for getdns is available at <https://github.com/getdnsapi/getdns>. You can fork from the repository.
@@ -61,7 +53,10 @@ body:
 
 <!-- <a href="https://awards.isoc.nl/innovatie/2018/"><img alt="GetDNS relieves programmers from the task of having to design and implement secure parsing and validation of domain info themselves. Instead it's just a call away  &quot;Hi! Two times domain name. One A and one AAAA with extra TLSA&quot;" src="/static/awards-isoc-nl-2018-727-en.jpg" style="width: 100%"></a>-->
 
-getdns is a modern asynchronous DNS API.
-It implements DNS entry points from a design developed and vetted by application developers, in an [API specification](/documentation/spec/).
-The open source C implementation of getdns is developed and maintained in collaboration by NLnet Labs, Sinodun and No Mountain Software.
-This implementation is licensed under the [New BSD License](http://opensource.org/licenses/BSD-3-Clause). 
+We regretfully announce that the getdns and Stubby projects are no longer maintained as of 2026. 1.7.3 and 0.4.3 will remain the last official releases.
+Whilst we do not plan any future releases, we will continue to try to answer new issues opened in the GitHub repositories on a best effort basis.
+If anyone is interested in maintaining this project in the future please contact [adopting@getdnsapi.net](mailto:adopting@getdnsapi.net) for more information. 
+
+Encrypted DNS transports are now natively supported on Windows and macOS, by systemd and on most mobile platforms.
+For more details on how to configure encrypted DNS on these platforms see for example this [guide](https://blog.pwnsy.com/encrypted-dns-guide) .
+

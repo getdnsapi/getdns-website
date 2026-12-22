@@ -1,0 +1,627 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <!-- Required meta tags always come first -->
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
+  <meta http-equiv="x-ua-compatible" content="ie=edge">
+  <link rel="shortcut icon" type="image/x-icon" href="../../../../static/favicon.ico?h=e9ddf61d">
+  <!-- Generated CSS, including Bootstrap -->
+  <link rel="stylesheet" href="../../../../static/gen/styles.css?h=9d93e07a">
+  <!-- Other things -->
+  <link rel="stylesheet" href="../../../../static/pygments.css">
+  <title>Enhanced getdns data access</title>
+</head>
+<body>
+  
+<nav class="navbar navbar-fixed-top navbar-default" role="navigation">
+  <div class="container">
+    <div class="navbar-header">
+      <button type="button" class="navbar-toggle" data-toggle="collapse" data-target="#top-navbar">
+        <span class="sr-only">Toggle navigation</span>
+        <span class="icon-bar"></span>
+        <span class="icon-bar"></span>
+        <span class="icon-bar"></span>
+      </button>
+      <a class="navbar-brand" href="../../../../"><img height="64" src="../../../../static/logo.svg" alt="getdns API"></a>
+    </div><!-- class="navbar-header" -->
+    <div id="top-navbar" class="navbar-collapse collapse">
+    <ul class="nav navbar-nav">
+          
+            
+          <li class="nav-item dropdown ">
+            <a class="nav-link dropdown-toggle" data-toggle="dropdown" href="../../../../quick-start/">Quick Start<span class="caret"></span></a>
+            <ul class="dropdown-menu" role="menu">
+            
+              <li class="nav-item ">
+                    
+                  <a class="nav-link" href="../../../../quick-start/cmake-quick-start/">cmake Quick Start</a>
+                
+              </li>
+            
+              <li class="nav-item ">
+                    
+                  <a class="nav-link" href="/blog/categories/basic">Basic examples</a>
+                
+              </li>
+            
+              <li class="nav-item ">
+                    
+                  <a class="nav-link" href="https://dnsprivacy.org/wiki/x/JYAT">Stubby</a>
+                
+              </li>
+            
+              <li class="nav-item ">
+                    
+                  <a class="nav-link" href="/blog/getdns_query">getdns_query</a>
+                
+              </li>
+            
+              <li class="nav-item ">
+                    
+                  <a class="nav-link" href="/blog/json-pointers">Enhanced getdns data access</a>
+                
+              </li>
+            
+            </ul>
+          </li>
+        
+      
+            
+          <li class="nav-item dropdown ">
+            <a class="nav-link dropdown-toggle" data-toggle="dropdown" href="../../../../documentation/">Documentation<span class="caret"></span></a>
+            <ul class="dropdown-menu" role="menu">
+            
+              <li class="nav-item ">
+                    
+                  <a class="nav-link" href="../../../../documentation/readme/">Readme</a>
+                
+              </li>
+            
+              <li class="nav-item ">
+                    
+                  <a class="nav-link" href="../../../../documentation/spec/">API Specification</a>
+                
+              </li>
+            
+              <li class="nav-item ">
+                    
+                  <a class="nav-link" href="../../../../documentation/manpages/">Manpages</a>
+                
+              </li>
+            
+              <li class="nav-item ">
+                    
+                  <a class="nav-link" href="/doxygen/">Doxygen documentation</a>
+                
+              </li>
+            
+              <li class="nav-item ">
+                    
+                  <a class="nav-link" href="https://getdns.readthedocs.org/">Python documentation</a>
+                
+              </li>
+            
+            </ul>
+          </li>
+        
+      
+            
+          <li class="nav-item ">
+            <a class="nav-link" href="../../../../presentations/">Presentations</a>
+          </li>
+        
+      
+            
+          <li class="nav-item ">
+            <a class="nav-link" href="../../../../releases/">Releases</a>
+          </li>
+        
+      
+    </ul>
+    
+      <!--
+      <div class="navbar-right hidequeryform">
+        <form class="navbar-form" method="POST">
+          <div class="input-group">
+            <input type="text" name="hostname" class="form-control" placeholder="Do a Query">
+          <span class="input-group-btn">
+            <button type="submit" class="btn btn-default"><span class="glyphicon glyphicon-search"></span></button>
+          </span>
+          </div>
+        </form>
+      </div>
+      -->
+    
+    </div><!-- class="navbar-collapse collapse" -->
+  </div><!-- class="container" -->
+</nav><!-- class="navbar navbar-fixed-top navbar-inverse" role="navigation" -->
+
+
+  <div class="container">
+    
+
+    <div class="row row-offcanvas row-offcanvas-right">
+
+      <div class="col-xs-12 col-sm-9">
+        <p class="pull-right visible-xs">
+          <button type="button" class="btn btn-primary btn-xs" data-toggle="offcanvas">Toggle nav</button>
+        </p>
+    
+        
+  
+  <div class="row">
+    <div class="hidden-lg col-xs-12" style="text-align: right; margin-bottom: -15px">
+        
+        
+          
+  
+    
+    <a href="../../../../tags/json-pointers/" class="btn btn-default tag btn-xs">
+      <span class="glyphicon glyphicon-tag"></span> JSON Pointers&nbsp;
+      <span class="badge">
+  
+  
+  3
+</span>
+    </a>
+
+  
+
+	  &nbsp;&nbsp;
+	
+        
+          
+    <a href="../../../../authors/melinda-shore/" class="btn btn-default tag btn-xs">
+      <span class="glyphicon glyphicon-user"></span> Melinda Shore&nbsp;
+      <span class="badge">
+  
+  3
+</span>
+    </a>
+
+	  &nbsp;&nbsp;
+	
+        
+        <span class="glyphicon glyphicon-calendar"></span>
+        Wed 03 Feb 2016
+        
+	&nbsp; <a href="../simple-lookup/"><span class="glyphicon glyphicon-arrow-right"></a>
+        
+    </div>
+  </div>
+  <div class="row">
+    <div class="visible-lg col-lg-3 thing-label">
+        <h1 style="white-space: nowrap">
+        <small style="font-size: 14px; color: #333">
+        
+        <span class="glyphicon glyphicon-calendar"></span>
+        Wed 03 Feb 2016
+        
+	&nbsp; <a href="../simple-lookup/"><span class="glyphicon glyphicon-arrow-right"></a>
+        
+	</small>
+	</h1>
+    </div>
+    
+  
+  <div class="col-lg-9 thing-header">
+    
+    <h1>Enhanced getdns data access</h1>
+    <img src="/static/gd-underline.svg">
+  </div>
+  
+
+  </div>
+  
+    <div class="row">
+      <div class="visible-lg col-lg-3 thing-label">
+        
+          
+    <a href="../../../../authors/melinda-shore/" class="btn btn-default tag btn-xs">
+      <span class="glyphicon glyphicon-user"></span> Melinda Shore&nbsp;
+      <span class="badge">
+  
+  3
+</span>
+    </a>
+
+	  <br><br>
+	
+        
+  
+    
+    <a href="../../../../tags/json-pointers/" class="btn btn-default tag btn-xs">
+      <span class="glyphicon glyphicon-tag"></span> JSON Pointers&nbsp;
+      <span class="badge">
+  
+  
+  3
+</span>
+    </a>
+
+  
+
+      </div>
+      <div class="col-lg-9">
+        
+
+        <p><a href="https://getdnsapi.net/">getdns</a> is a modern, improved DNS API which provides ease of access to advanced DNS features, including flexible transport options, roadblock (firewall and NAT) avoidance, one-step DNSSEC validation, and a host of other features either not available elsewhere or available through a complicated programming interface that often requires detailed knowledge of DNS internals.  The API was originally specified by Paul Hoffman and is being implemented by a team from NLNet Labs, Verisign Labs, Sinodun Internet Technologies, and No Mountain software. In addition to the <a href="https://github.com/getdnsapi/getdns">C API</a>, language bindings are also available for <a href="https://github.com/getdnsapi/getdns-python-bindings">Python</a>, <a href="https://github.com/getdnsapi/getdns-php-bindings">PHP</a>, and <a href="https://github.com/getdnsapi/getdns-node">Node.js</a>.</p>
+<p>While the query interface is extremely easy-to-use for the programmer, up until the newest release the returned data could be onerous to process, with the data being represented as dictionaries, lists, and (often) bindatas, none of which are native to C, and which can require a lot of repetitive code to drill down into deeply-nested data structures.  Because of this, we've specified and implemented a new interface in which data elements can be accessed directly using a syntax similar to <a href="https://tools.ietf.org/html/rfc6901">JSON pointers</a> and to Unix filesystem pathnames.</p>
+<p>For example, rather than getting individual answer records by pulling out <code>replies_tree</code> then looping through each reply in the list and for each of those pull out the <code>answer</code> and then go through that list to pull out answer data, getting the answer data is now as simple as</p>
+<div class="highlight"><pre><span></span><span class="n">getdns_dict_get_int</span><span class="p">(</span><span class="n">response</span><span class="p">,</span><span class="w"> </span><span class="s">"/replies_tree/0/answer/0/type"</span><span class="p">,</span><span class="w"> </span><span class="o">&amp;</span><span class="n">type</span><span class="p">);</span>
+</pre></div>
+<p>(to retrieve the record type). The reduction in programmer effort and code size becomes particularly apparent when looping through lists, which you'd do by getting the list length and using snprintf to format the string containing the element to retrieve:</p>
+<div class="highlight"><pre><span></span><span class="p">(</span><span class="kt">void</span><span class="p">)</span><span class="n">getdns_list_get_length</span><span class="p">(</span><span class="n">replies_tree</span><span class="p">,</span><span class="w"> </span><span class="o">&amp;</span><span class="n">nanswers</span><span class="p">);</span><span class="w">  </span>
+<span class="k">for</span><span class="w"> </span><span class="p">(</span><span class="w"> </span><span class="n">i</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="mi">0</span><span class="w"> </span><span class="p">;</span><span class="w"> </span><span class="n">i</span><span class="w"> </span><span class="o">&lt;</span><span class="w"> </span><span class="p">(</span><span class="kt">int</span><span class="p">)</span><span class="n">nanswers</span><span class="w"> </span><span class="p">;</span><span class="w"> </span><span class="n">i</span><span class="o">++</span><span class="w"> </span><span class="p">)</span><span class="w"> </span><span class="p">{</span><span class="w">  </span>
+<span class="w">  </span><span class="n">snprintf</span><span class="p">(</span><span class="n">element</span><span class="p">,</span><span class="w"> </span><span class="n">MAXELEM</span><span class="p">,</span><span class="w"> </span><span class="s">"/replies_tree/%d/answer/0/type"</span><span class="p">,</span><span class="w"> </span><span class="n">i</span><span class="p">);</span><span class="w">  </span>
+<span class="w">  </span><span class="p">(</span><span class="kt">void</span><span class="p">)</span><span class="n">getdns_dict_get_int</span><span class="p">(</span><span class="n">response</span><span class="p">,</span><span class="w"> </span><span class="n">element</span><span class="p">,</span><span class="w"> </span><span class="o">&amp;</span><span class="n">type</span><span class="p">);</span><span class="w">  </span>
+<span class="w">       </span><span class="cm">/* do something with the data */</span><span class="w">  </span>
+<span class="p">}</span>
+</pre></div>
+<p>I've put up a demo program with complete code on Github, <a href="https://github.com/MelindaShore/getdns-sample/blob/master/parsedemo.c">here</a>.</p>
+<p>By the way, another extremely handy new feature is pretty-printers for both getdns dicts and getdns lists. If you ever find yourself scratching your head over the structure of getdns returned data, using these functions to dump the contents to your screen or to a file can be a terrific time-saver. the functions are <code>getdns_pretty_print_dict()</code> and <code>getdns_pretty_print_list()</code>. For example, I sometimes like to use it as follows:</p>
+<div class="highlight"><pre><span></span><span class="n">printf</span><span class="p">(</span><span class="s">"%s</span><span class="se">\n</span><span class="s">"</span><span class="p">,</span><span class="w"> </span><span class="n">getdns_pretty_print_dict</span><span class="p">(</span><span class="n">response</span><span class="p">));</span>
+</pre></div>
+<p>which will print a well-formatted and easy-to-read representation of the data to my screen.</p>
+<p>We've added a number of other features not in the original specification. Some of these provide improvements to the API itself, while others implement new DNS features and transport options. All of these contribute to the API's appeal to those who need or want access to advanced DNS services to implement application features or as a platform for other DNS-related services. I'll be posting more about those in the coming weeks.</p>
+<p class="origin-reference">This post first appeared at <a href="https://melindashore.blogspot.nl/2016/02/enhanced-getdns-data-access.html">https://melindashore.blogspot.nl/2016/02/enhanced-getdns-data-access.html</a></p>
+      </div>
+    </div>
+  
+
+  
+
+  
+  
+    
+    
+    
+    
+    
+    
+    <div class="row"><div class="col-sm-12" style="height: 100px"></div></div>
+      
+        
+      
+  <div class="row">
+  <div class="col-lg-12 thing-header">
+    <hr>
+    <h1><span class="thing-header-prefix">Related by</span> JSON Pointers</h1>
+    <img src="/static/gd-underline.svg">
+  </div>
+  </div>
+
+      <div class="row thing-row image-thing-row">
+        
+          <div class="col-xs-6 col-md-4 col-lg-3 small-thing">
+            
+  
+      <a class="feature-img-link" href="
+  ../../../simple-lookup/
+">
+      <div class="small-thing-header">
+        
+	  
+	  
+	    <img src="../../../simple-lookup/telefonbog@224x144.jpg">
+	  
+        
+
+        <div class="small-thing-title">
+          <span class="glyphicon glyphicon-pencil"></span>&nbsp;&nbsp;How to do a simple query
+        </div>
+      </div>
+      </a>
+      <span class="glyphicon glyphicon-calendar"></span>&nbsp;&nbsp;Mon 16 Jan 2017<br>
+
+    
+    
+    
+      
+      <a class="btn btn-default btn-xs tag" href="../../../../authors/willem-toorop/"><span class="glyphicon glyphicon-user"></span>&nbsp;&nbsp;Willem Toorop</a>
+    
+    
+    
+      
+        
+        <a class="btn btn-default btn-xs tag" href="../../../../tags/json-pointers/"><span class="glyphicon glyphicon-tag"></span>&nbsp;&nbsp;JSON Pointers</a>
+      
+    
+
+    
+      <div class="small-teaser">
+        Demo of doing an address lookup with getdns both synchronous and asynchronous
+      </div>
+    
+
+          </div>
+        
+          <div class="col-xs-6 col-md-4 col-lg-3 small-thing">
+            
+  
+      <a class="feature-img-link" href="
+  ../../../../releases/getdns-0-5-0/
+">
+      <div class="small-thing-header">
+        
+
+        <div class="small-thing-title">
+          <span class="glyphicon glyphicon-download-alt"></span>&nbsp;&nbsp;getdns-0.5.0 release
+        </div>
+      </div>
+      </a>
+      <span class="glyphicon glyphicon-calendar"></span>&nbsp;&nbsp;Thu 29 Oct 2015<br>
+
+    
+    
+    
+    
+    
+      
+        
+        <a class="btn btn-default btn-xs tag" href="../../../../tags/json-pointers/"><span class="glyphicon glyphicon-tag"></span>&nbsp;&nbsp;JSON Pointers</a>
+      
+    
+
+    
+      <div class="small-teaser">
+        No ldns dependency anymore, JSON pointers with dicts and experimental TLS hostname authentication
+      </div>
+    
+
+          </div>
+        
+      </div>
+
+      
+    
+  
+  
+
+
+  
+    
+  
+  
+      
+        <div class="row"><div class="col-sm-12" style="height: 75px"></div></div>
+        
+      
+  <div class="row">
+  <div class="col-lg-12 thing-header">
+    <hr>
+    <h1><span class="thing-header-prefix">Other by</span> Melinda Shore</h1>
+    <img src="/static/gd-underline.svg">
+  </div>
+  </div>
+
+      <div class="row thing-row image-thing-row">
+        
+          <div class="col-xs-6 col-md-4 col-lg-3 small-thing">
+            
+  
+      <a class="feature-img-link" href="
+  ../../../../presentations/how-to-get-a-trustworthy-dns-privacy-enabling-recursive-resolver/
+">
+      <div class="small-thing-header">
+        
+	  
+	  
+	    <img src="../../../../presentations/how-to-get-a-trustworthy-dns-privacy-enabling-recursive-resolver/ndss2017@224x144.png">
+	  
+        
+
+        <div class="small-thing-title">
+          <span class="glyphicon glyphicon-blackboard"></span>&nbsp;&nbsp;How to get a trustworthy DNS Privacy enabling recursive resolver
+        </div>
+      </div>
+      </a>
+      <span class="glyphicon glyphicon-calendar"></span>&nbsp;&nbsp;Sun 26 Feb 2017<br>
+
+    
+      <a href="https://www.internetsociety.org/events/ndss-symposium/ndss-symposium-2017/dns-privacy-workshop-2017-programme"><span class="glyphicon glyphicon-map-marker"></span>&nbsp;&nbsp;NDSS2017</a>
+      
+      <br>
+    
+    
+    
+      
+        
+        <a class="btn btn-default btn-xs tag" href="../../../../authors/willem-toorop/"><span class="glyphicon glyphicon-user"></span>&nbsp;&nbsp;Willem Toorop</a>
+      
+        
+        <a class="btn btn-default btn-xs tag" href="../../../../authors/benno-overeinder/"><span class="glyphicon glyphicon-user"></span>&nbsp;&nbsp;Benno Overeinder</a>
+      
+        
+        <a class="btn btn-default btn-xs tag" href="../../../../authors/melinda-shore/"><span class="glyphicon glyphicon-user"></span>&nbsp;&nbsp;Melinda Shore</a>
+      
+    
+    
+      
+        
+        <a class="btn btn-default btn-xs tag" href="../../../../tags/dns-privacy/"><span class="glyphicon glyphicon-tag"></span>&nbsp;&nbsp;DNS Privacy</a>
+      
+    
+
+    
+      <div class="small-teaser">
+        Analysis of authentication mechanisms for DNS Privacy enabling recursive resolvers, presented at the NDSS2017
+      </div>
+    
+
+          </div>
+        
+          <div class="col-xs-6 col-md-4 col-lg-3 small-thing">
+            
+  
+      <a class="feature-img-link" href="
+  ../../../../presentations/advanced-dns-services-application-security-and-user-privacy/
+">
+      <div class="small-thing-header">
+        
+	  
+	  
+	    <img src="../../../../presentations/advanced-dns-services-application-security-and-user-privacy/pycon@224x144.jpg">
+	  
+        
+
+        <div class="small-thing-title">
+          <span class="glyphicon glyphicon-blackboard"></span>&nbsp;&nbsp;Advanced DNS Services: Application Security and User Privacy
+        </div>
+      </div>
+      </a>
+      <span class="glyphicon glyphicon-calendar"></span>&nbsp;&nbsp;Tue 31 May 2016<br>
+
+    
+      <a href="https://us.pycon.org/2016/schedule/presentation/2004/"><span class="glyphicon glyphicon-map-marker"></span>&nbsp;&nbsp;PyCon 2016</a>
+      
+        <a style="float: right" href="https://www.youtube.com/watch?v=404-wV3FK_k"><span class="glyphicon glyphicon-film"></span></a>
+      
+      <br>
+    
+    
+    
+      
+        
+        <a class="btn btn-default btn-xs tag" href="../../../../authors/melinda-shore/"><span class="glyphicon glyphicon-user"></span>&nbsp;&nbsp;Melinda Shore</a>
+      
+    
+    
+
+    
+      <div class="small-teaser">
+        Talk at PyCon 2016 about how to use new DNS features from python with getdns
+      </div>
+    
+
+          </div>
+        
+      </div>
+
+      
+    
+
+  
+
+
+
+      </div><!-- class="col-xs-12 col-sm-9" -->
+
+      <div class="col-xs-6 col-sm-3 sidebar-offcanvas" id="sidebar" role="navigation">
+	
+	<div class="panel panel-query hidequeryresult">
+	  <div class="panel-heading"><b>Query result</b></div>
+	  <div class="panel-body">
+	    QUERYSMALL
+	  </div>
+	</div>
+	
+        
+  
+  <div class="panel panel-default">
+    <div class="panel-heading">
+      <h1 class="panel-title"><a href="../">Basic examples</a></h1>
+    </div>
+    <div class="list-group list-group-default">
+      
+        <a href="
+  ../simple-lookup/
+" class="list-group-item">
+	  <b>How to do a simple query</b> 2017-01-16<br>
+          Demo of doing an address lookup with getdns both synchronous and asynchronous
+	</a>
+      
+        <a href="
+  ./
+" class="list-group-item">
+	  <b>Enhanced getdns data access</b> 2016-02-03<br>
+          Motivation, introduction and demonstration of JSON-pointers
+	</a>
+      
+    </div>
+  </div>
+
+
+
+      </div><!-- class="col-xs-6 col-sm-3 sidebar-offcanvas" id="sidebar" -->
+
+    </div><!-- class="row row-offcanvas row-offcanvas-right" -->
+    
+  </div><!-- class="container" -->
+  
+<nav class="navbar navbar-default navbar-static-bottom">
+  <div class="container">
+    <div class="navbar-header">
+      <button type="button" class="navbar-toggle collapsed" data-toggle="collapse" data-target="#bottom-navbar">
+        <span class="sr-only">Toggle navigation</span>
+        <span class="icon-bar"></span>
+        <span class="icon-bar"></span>
+        <span class="icon-bar"></span>
+      </button>
+    </div>
+    <div id="bottom-navbar" class="navbar-collapse collapse">
+    <div class="navbar-left social-bar">
+       <a href="https://github.com/getdnsapi/getdns"><img src="/static/github.png"></a>
+       <a href="https://repology.org/metapackage/getdns/versions"><img src="/static/repology.png"></a>
+       <a href="https://twitter.com/getdnsapi"><img src="/static/twitter.png"></a>
+       <a href="mailto:team@getdnsapi.net"><img src="/static/at.png"></a>
+    </div>
+    <p class="navbar-text navbar-right">&copy; Copyright 2017 by the <a class="navbar-link" href="mailto:team@getdnsapi.net">getdns team</a>.</p>
+    <ul class="nav navbar-nav navbar-right">
+          
+            
+          <li class="nav-item ">
+            <a class="nav-link" href="../../../">All posts</a>
+          </li>
+        
+      
+            
+          <li class="nav-item ">
+            <a class="nav-link" href="../../../../bindings/">All bindings</a>
+          </li>
+        
+      
+            
+          <li class="nav-item dropup">
+            <a class="nav-link dropdown-toggle" data-toggle="dropdown" href="../../../../contact/">Contact<span class="caret"></span></a>
+            <ul class="dropdown-menu" role="menu">
+            
+              <li class="nav-item ">
+                
+                  <a class="nav-link" href="https://github.com/getdnsapi/getdns/issues">Submit a bug report</a>
+                
+              </li>
+            
+              <li class="nav-item ">
+                
+                  <a class="nav-link" href="https://www.mailmanlists.net/">Mailing lists are hosted by MailmanLists</a>
+                
+              </li>
+            
+              <li class="nav-item ">
+                
+                  <a class="nav-link" href="https://lists.getdnsapi.net/mailman/listinfo/users">Subscribe to the users mailing-list</a>
+                
+              </li>
+            
+              <li class="nav-item ">
+                
+                  <a class="nav-link" href="mailto:team@getdnsapi.net">Email us: team@getdnsapi.net</a>
+                
+              </li>
+            
+            </ul>
+          </li>
+        
+      
+    </ul>
+    </div>
+  </div>
+</nav>
+
+  <script type=text/javascript src="../../../../static/gen/app.js?h=47d9634c" charset="utf-8"></script>
+</body>
+</html>
+

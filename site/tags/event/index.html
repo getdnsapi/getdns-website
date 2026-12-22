@@ -1,0 +1,843 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <!-- Required meta tags always come first -->
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
+  <meta http-equiv="x-ua-compatible" content="ie=edge">
+  <link rel="shortcut icon" type="image/x-icon" href="../../static/favicon.ico?h=e9ddf61d">
+  <!-- Generated CSS, including Bootstrap -->
+  <link rel="stylesheet" href="../../static/gen/styles.css?h=9d93e07a">
+  <!-- Other things -->
+  <link rel="stylesheet" href="../../static/pygments.css">
+  <title>Event</title>
+</head>
+<body>
+  
+<nav class="navbar navbar-fixed-top navbar-default" role="navigation">
+  <div class="container">
+    <div class="navbar-header">
+      <button type="button" class="navbar-toggle" data-toggle="collapse" data-target="#top-navbar">
+        <span class="sr-only">Toggle navigation</span>
+        <span class="icon-bar"></span>
+        <span class="icon-bar"></span>
+        <span class="icon-bar"></span>
+      </button>
+      <a class="navbar-brand" href="../../"><img height="64" src="../../static/logo.svg" alt="getdns API"></a>
+    </div><!-- class="navbar-header" -->
+    <div id="top-navbar" class="navbar-collapse collapse">
+    <ul class="nav navbar-nav">
+          
+            
+          <li class="nav-item dropdown ">
+            <a class="nav-link dropdown-toggle" data-toggle="dropdown" href="../../quick-start/">Quick Start<span class="caret"></span></a>
+            <ul class="dropdown-menu" role="menu">
+            
+              <li class="nav-item ">
+                    
+                  <a class="nav-link" href="../../quick-start/cmake-quick-start/">cmake Quick Start</a>
+                
+              </li>
+            
+              <li class="nav-item ">
+                    
+                  <a class="nav-link" href="/blog/categories/basic">Basic examples</a>
+                
+              </li>
+            
+              <li class="nav-item ">
+                    
+                  <a class="nav-link" href="https://dnsprivacy.org/wiki/x/JYAT">Stubby</a>
+                
+              </li>
+            
+              <li class="nav-item ">
+                    
+                  <a class="nav-link" href="/blog/getdns_query">getdns_query</a>
+                
+              </li>
+            
+              <li class="nav-item ">
+                    
+                  <a class="nav-link" href="/blog/json-pointers">Enhanced getdns data access</a>
+                
+              </li>
+            
+            </ul>
+          </li>
+        
+      
+            
+          <li class="nav-item dropdown ">
+            <a class="nav-link dropdown-toggle" data-toggle="dropdown" href="../../documentation/">Documentation<span class="caret"></span></a>
+            <ul class="dropdown-menu" role="menu">
+            
+              <li class="nav-item ">
+                    
+                  <a class="nav-link" href="../../documentation/readme/">Readme</a>
+                
+              </li>
+            
+              <li class="nav-item ">
+                    
+                  <a class="nav-link" href="../../documentation/spec/">API Specification</a>
+                
+              </li>
+            
+              <li class="nav-item ">
+                    
+                  <a class="nav-link" href="../../documentation/manpages/">Manpages</a>
+                
+              </li>
+            
+              <li class="nav-item ">
+                    
+                  <a class="nav-link" href="/doxygen/">Doxygen documentation</a>
+                
+              </li>
+            
+              <li class="nav-item ">
+                    
+                  <a class="nav-link" href="https://getdns.readthedocs.org/">Python documentation</a>
+                
+              </li>
+            
+            </ul>
+          </li>
+        
+      
+            
+          <li class="nav-item ">
+            <a class="nav-link" href="../../presentations/">Presentations</a>
+          </li>
+        
+      
+            
+          <li class="nav-item ">
+            <a class="nav-link" href="../../releases/">Releases</a>
+          </li>
+        
+      
+    </ul>
+    
+      <!--
+      <div class="navbar-right hidequeryform">
+        <form class="navbar-form" method="POST">
+          <div class="input-group">
+            <input type="text" name="hostname" class="form-control" placeholder="Do a Query">
+          <span class="input-group-btn">
+            <button type="submit" class="btn btn-default"><span class="glyphicon glyphicon-search"></span></button>
+          </span>
+          </div>
+        </form>
+      </div>
+      -->
+    
+    </div><!-- class="navbar-collapse collapse" -->
+  </div><!-- class="container" -->
+</nav><!-- class="navbar navbar-fixed-top navbar-inverse" role="navigation" -->
+
+
+  <div class="container">
+    
+
+    <div class="row row-offcanvas row-offcanvas-right">
+
+      <div class="col-xs-12 col-sm-9">
+        <p class="pull-right visible-xs">
+          <button type="button" class="btn btn-primary btn-xs" data-toggle="offcanvas">Toggle nav</button>
+        </p>
+    
+        
+  
+  
+  
+  
+  
+      
+  <div class="row">
+  <div class="col-lg-12 thing-header">
+    
+    <h1><span class="glyphicon glyphicon-tag"></span> Event</h1>
+    <img src="/static/gd-underline.svg">
+  </div>
+  </div>
+
+      <div class="row thing-row image-thing-row">
+        
+          <div class="col-xs-6 col-md-4 small-thing">
+            
+  
+      <a class="feature-img-link" href="
+  https://www.ietf.org/registration/MeetingWiki/wiki/doku.php?id=100hackathon
+">
+      <div class="small-thing-header">
+        
+
+        <div class="small-thing-title">
+          <span class="glyphicon glyphicon-star"></span>&nbsp;&nbsp;IETF100 Hackathon prize
+        </div>
+      </div>
+      </a>
+      <span class="glyphicon glyphicon-calendar"></span>&nbsp;&nbsp;Sun 12 Nov 2017<br>
+
+    
+    
+    
+    
+    
+      
+        
+        <a class="btn btn-default btn-xs tag" href="./"><span class="glyphicon glyphicon-tag"></span>&nbsp;&nbsp;Event</a>
+      
+    
+
+    
+      <div class="small-teaser">
+        Best overall prize won at IETF100 Hackathon!
+      </div>
+    
+
+          </div>
+        
+          <div class="col-xs-6 col-md-4 small-thing">
+            
+  
+      <a class="feature-img-link" href="
+  https://www.ietf.org/registration/MeetingWiki/wiki/94hackathon
+">
+      <div class="small-thing-header">
+        
+
+        <div class="small-thing-title">
+          <span class="glyphicon glyphicon-star"></span>&nbsp;&nbsp;IETF94 Hackathon prize
+        </div>
+      </div>
+      </a>
+      <span class="glyphicon glyphicon-calendar"></span>&nbsp;&nbsp;Sun 01 Nov 2015<br>
+
+    
+    
+    
+    
+    
+      
+        
+        <a class="btn btn-default btn-xs tag" href="./"><span class="glyphicon glyphicon-tag"></span>&nbsp;&nbsp;Event</a>
+      
+    
+
+    
+      <div class="small-teaser">
+        Prize won with getdns used in IETF94 Hackathon
+      </div>
+    
+
+          </div>
+        
+          <div class="col-xs-6 col-md-4 small-thing">
+            
+  
+      <a class="feature-img-link" href="
+  http://ietf.org/meeting/93/93-bits-n-bites.html
+">
+      <div class="small-thing-header">
+        
+
+        <div class="small-thing-title">
+          <span class="glyphicon glyphicon-star"></span>&nbsp;&nbsp;getdns @ hackathon table @ Bits-n-Bites @ IETF93
+        </div>
+      </div>
+      </a>
+      <span class="glyphicon glyphicon-calendar"></span>&nbsp;&nbsp;Thu 23 Jul 2015<br>
+
+    
+    
+    
+    
+    
+      
+        
+        <a class="btn btn-default btn-xs tag" href="./"><span class="glyphicon glyphicon-tag"></span>&nbsp;&nbsp;Event</a>
+      
+    
+
+    
+      <div class="small-teaser">
+        Prize winners demo at the hackathon table of IETF93
+      </div>
+    
+
+          </div>
+        
+          <div class="col-xs-6 col-md-4 small-thing">
+            
+  
+      <a class="feature-img-link" href="
+  
+">
+      <div class="small-thing-header">
+        
+
+        <div class="small-thing-title">
+          <span class="glyphicon glyphicon-star"></span>&nbsp;&nbsp;Beer BoF @ IETF93
+        </div>
+      </div>
+      </a>
+      <span class="glyphicon glyphicon-calendar"></span>&nbsp;&nbsp;Thu 23 Jul 2015<br>
+
+    
+    
+    
+    
+    
+      
+        
+        <a class="btn btn-default btn-xs tag" href="./"><span class="glyphicon glyphicon-tag"></span>&nbsp;&nbsp;Event</a>
+      
+    
+
+    
+      <div class="small-teaser">
+        Beer BoF at the IETF93 in Prague
+      </div>
+    
+
+          </div>
+        
+          <div class="col-xs-6 col-md-4 small-thing">
+            
+  
+      <a class="feature-img-link" href="
+  https://www.ietf.org/registration/MeetingWiki/wiki/93hackathon
+">
+      <div class="small-thing-header">
+        
+
+        <div class="small-thing-title">
+          <span class="glyphicon glyphicon-star"></span>&nbsp;&nbsp;IETF93 Hackathon prize
+        </div>
+      </div>
+      </a>
+      <span class="glyphicon glyphicon-calendar"></span>&nbsp;&nbsp;Sun 19 Jul 2015<br>
+
+    
+    
+    
+    
+    
+      
+        
+        <a class="btn btn-default btn-xs tag" href="./"><span class="glyphicon glyphicon-tag"></span>&nbsp;&nbsp;Event</a>
+      
+    
+
+    
+      <div class="small-teaser">
+        Prize won with getdns used in IETF93 Hackathon
+      </div>
+    
+
+          </div>
+        
+          <div class="col-xs-6 col-md-4 small-thing">
+            
+  
+      <a class="feature-img-link" href="
+  http://thenextweb.com/conference/europe/
+">
+      <div class="small-thing-header">
+        
+
+        <div class="small-thing-title">
+          <span class="glyphicon glyphicon-star"></span>&nbsp;&nbsp;TNW 2015
+        </div>
+      </div>
+      </a>
+      <span class="glyphicon glyphicon-calendar"></span>&nbsp;&nbsp;Wed 22 Apr 2015<br>
+
+    
+    
+    
+    
+    
+      
+        
+        <a class="btn btn-default btn-xs tag" href="./"><span class="glyphicon glyphicon-tag"></span>&nbsp;&nbsp;Event</a>
+      
+    
+
+    
+      <div class="small-teaser">
+        getdns at the TNW Hack Battle.
+      </div>
+    
+
+          </div>
+        
+          <div class="col-xs-6 col-md-4 small-thing">
+            
+  
+      <a class="feature-img-link" href="
+  
+">
+      <div class="small-thing-header">
+        
+
+        <div class="small-thing-title">
+          <span class="glyphicon glyphicon-star"></span>&nbsp;&nbsp;Beer BoF @ IETF91
+        </div>
+      </div>
+      </a>
+      <span class="glyphicon glyphicon-calendar"></span>&nbsp;&nbsp;Sun 09 Nov 2014<br>
+
+    
+    
+    
+    
+    
+      
+        
+        <a class="btn btn-default btn-xs tag" href="./"><span class="glyphicon glyphicon-tag"></span>&nbsp;&nbsp;Event</a>
+      
+    
+
+    
+      <div class="small-teaser">
+        Beer BoF held at the IETF91 in Honolulu
+      </div>
+    
+
+          </div>
+        
+          <div class="col-xs-6 col-md-4 small-thing">
+            
+  
+      <a class="feature-img-link" href="
+  
+">
+      <div class="small-thing-header">
+        
+
+        <div class="small-thing-title">
+          <span class="glyphicon glyphicon-star"></span>&nbsp;&nbsp;Beer BoF @ IETF90
+        </div>
+      </div>
+      </a>
+      <span class="glyphicon glyphicon-calendar"></span>&nbsp;&nbsp;Mon 21 Jul 2014<br>
+
+    
+    
+    
+    
+    
+      
+        
+        <a class="btn btn-default btn-xs tag" href="./"><span class="glyphicon glyphicon-tag"></span>&nbsp;&nbsp;Event</a>
+      
+    
+
+    
+      <div class="small-teaser">
+        Beer BoF held at the IETF90 in Toronto
+      </div>
+    
+
+          </div>
+        
+          <div class="col-xs-6 col-md-4 small-thing">
+            
+  
+      <a class="feature-img-link" href="
+  tnw.html
+">
+      <div class="small-thing-header">
+        
+
+        <div class="small-thing-title">
+          <span class="glyphicon glyphicon-star"></span>&nbsp;&nbsp;TNW 2014 Challenge
+        </div>
+      </div>
+      </a>
+      <span class="glyphicon glyphicon-calendar"></span>&nbsp;&nbsp;Wed 23 Apr 2014<br>
+
+    
+    
+    
+    
+    
+      
+        
+        <a class="btn btn-default btn-xs tag" href="./"><span class="glyphicon glyphicon-tag"></span>&nbsp;&nbsp;Event</a>
+      
+    
+
+    
+      <div class="small-teaser">
+        Hack battle in Amsterdam
+      </div>
+    
+
+          </div>
+        
+          <div class="col-xs-6 col-md-4 small-thing">
+            
+  
+      <a class="feature-img-link" href="
+  
+">
+      <div class="small-thing-header">
+        
+
+        <div class="small-thing-title">
+          <span class="glyphicon glyphicon-star"></span>&nbsp;&nbsp;INTAREA-WG @ IETF89
+        </div>
+      </div>
+      </a>
+      <span class="glyphicon glyphicon-calendar"></span>&nbsp;&nbsp;Tue 04 Mar 2014<br>
+
+    
+    
+    
+    
+    
+      
+        
+        <a class="btn btn-default btn-xs tag" href="./"><span class="glyphicon glyphicon-tag"></span>&nbsp;&nbsp;Event</a>
+      
+    
+
+    
+      <div class="small-teaser">
+        Presentation at IETF 89 INTAREA WG meeting in London
+      </div>
+    
+
+          </div>
+        
+          <div class="col-xs-6 col-md-4 small-thing">
+            
+  
+      <a class="feature-img-link" href="
+  
+">
+      <div class="small-thing-header">
+        
+
+        <div class="small-thing-title">
+          <span class="glyphicon glyphicon-star"></span>&nbsp;&nbsp;APPAREA-WG @ IETF89
+        </div>
+      </div>
+      </a>
+      <span class="glyphicon glyphicon-calendar"></span>&nbsp;&nbsp;Mon 03 Mar 2014<br>
+
+    
+    
+    
+    
+    
+      
+        
+        <a class="btn btn-default btn-xs tag" href="./"><span class="glyphicon glyphicon-tag"></span>&nbsp;&nbsp;Event</a>
+      
+    
+
+    
+      <div class="small-teaser">
+        Presentation at IETF 89 APPAREA WG meeting in London
+      </div>
+    
+
+          </div>
+        
+      </div>
+
+  
+
+
+
+      </div><!-- class="col-xs-12 col-sm-9" -->
+
+      <div class="col-xs-6 col-sm-3 sidebar-offcanvas" id="sidebar" role="navigation">
+	
+	<div class="panel panel-query hidequeryresult">
+	  <div class="panel-heading"><b>Query result</b></div>
+	  <div class="panel-body">
+	    QUERYSMALL
+	  </div>
+	</div>
+	
+        
+  <div class="panel panel-default">
+    <div class="panel-heading">
+      <h1 class="panel-title"><a href="../"><span class="glyphicon glyphicon-tags"></span>&nbsp;&nbsp;Tags</a></h1>
+    </div>
+    <div class="panel-body">
+      
+  
+    
+    <a href="../getdns-1-0-0/" class="btn btn-default tag btn-xs">
+      <span class="glyphicon glyphicon-tag"></span> 1.0.0 release&nbsp;
+      <span class="badge">
+  
+  
+  3
+</span>
+    </a>
+
+    
+  
+    
+    <a href="../getdns-1-1-0/" class="btn btn-default tag btn-xs">
+      <span class="glyphicon glyphicon-tag"></span> 1.1.0 release&nbsp;
+      <span class="badge">
+  
+  
+  7
+</span>
+    </a>
+
+    
+  
+    
+    <a href="../announcement/" class="btn btn-default tag btn-xs">
+      <span class="glyphicon glyphicon-tag"></span> Announcement&nbsp;
+      <span class="badge">
+  
+  
+  7
+</span>
+    </a>
+
+    
+  
+    
+    <a href="../cmake/" class="btn btn-default tag btn-xs">
+      <span class="glyphicon glyphicon-tag"></span> cmake&nbsp;
+      <span class="badge">
+  
+  
+  3
+</span>
+    </a>
+
+    
+  
+    
+    <a href="../dane/" class="btn btn-default tag btn-xs">
+      <span class="glyphicon glyphicon-tag"></span> DANE&nbsp;
+      <span class="badge">
+  
+  
+  0
+</span>
+    </a>
+
+    
+  
+    
+    <a href="../dns-privacy/" class="btn btn-default tag btn-xs">
+      <span class="glyphicon glyphicon-tag"></span> DNS Privacy&nbsp;
+      <span class="badge">
+  
+  
+  22
+</span>
+    </a>
+
+    
+  
+    
+    <a href="../end-2-endness/" class="btn btn-default tag btn-xs">
+      <span class="glyphicon glyphicon-tag"></span> end-2-endness&nbsp;
+      <span class="badge">
+  
+  
+  6
+</span>
+    </a>
+
+    
+  
+    
+    <a href="./" class="btn btn-primary tag btn-xs">
+      <span class="glyphicon glyphicon-tag"></span> Event&nbsp;
+      <span class="badge">
+  
+  
+  11
+</span>
+    </a>
+
+    
+  
+    
+    <a href="../gnutls/" class="btn btn-default tag btn-xs">
+      <span class="glyphicon glyphicon-tag"></span> GnuTLS&nbsp;
+      <span class="badge">
+  
+  
+  1
+</span>
+    </a>
+
+    
+  
+    
+    <a href="../hackathon/" class="btn btn-default tag btn-xs">
+      <span class="glyphicon glyphicon-tag"></span> Hackathon&nbsp;
+      <span class="badge">
+  
+  
+  10
+</span>
+    </a>
+
+    
+  
+    
+    <a href="../json-pointers/" class="btn btn-default tag btn-xs">
+      <span class="glyphicon glyphicon-tag"></span> JSON Pointers&nbsp;
+      <span class="badge">
+  
+  
+  3
+</span>
+    </a>
+
+    
+  
+    
+    <a href="../media/" class="btn btn-default tag btn-xs">
+      <span class="glyphicon glyphicon-tag"></span> Media&nbsp;
+      <span class="badge">
+  
+  
+  18
+</span>
+    </a>
+
+    
+  
+    
+    <a href="../windows/" class="btn btn-default tag btn-xs">
+      <span class="glyphicon glyphicon-tag"></span> MS Windows&nbsp;
+      <span class="badge">
+  
+  
+  3
+</span>
+    </a>
+
+    
+  
+    
+    <a href="../stubby/" class="btn btn-default tag btn-xs">
+      <span class="glyphicon glyphicon-tag"></span> Stubby&nbsp;
+      <span class="badge">
+  
+  
+  30
+</span>
+    </a>
+
+    
+  
+    
+    <a href="../zeroconf-dnssec/" class="btn btn-default tag btn-xs">
+      <span class="glyphicon glyphicon-tag"></span> Zero config DNSSEC&nbsp;
+      <span class="badge">
+  
+  
+  5
+</span>
+    </a>
+
+    
+  
+
+    </div>
+  </div>
+
+
+      </div><!-- class="col-xs-6 col-sm-3 sidebar-offcanvas" id="sidebar" -->
+
+    </div><!-- class="row row-offcanvas row-offcanvas-right" -->
+    
+  </div><!-- class="container" -->
+  
+<nav class="navbar navbar-default navbar-static-bottom">
+  <div class="container">
+    <div class="navbar-header">
+      <button type="button" class="navbar-toggle collapsed" data-toggle="collapse" data-target="#bottom-navbar">
+        <span class="sr-only">Toggle navigation</span>
+        <span class="icon-bar"></span>
+        <span class="icon-bar"></span>
+        <span class="icon-bar"></span>
+      </button>
+    </div>
+    <div id="bottom-navbar" class="navbar-collapse collapse">
+    <div class="navbar-left social-bar">
+       <a href="https://github.com/getdnsapi/getdns"><img src="/static/github.png"></a>
+       <a href="https://repology.org/metapackage/getdns/versions"><img src="/static/repology.png"></a>
+       <a href="https://twitter.com/getdnsapi"><img src="/static/twitter.png"></a>
+       <a href="mailto:team@getdnsapi.net"><img src="/static/at.png"></a>
+    </div>
+    <p class="navbar-text navbar-right">&copy; Copyright 2017 by the <a class="navbar-link" href="mailto:team@getdnsapi.net">getdns team</a>.</p>
+    <ul class="nav navbar-nav navbar-right">
+          
+            
+          <li class="nav-item ">
+            <a class="nav-link" href="../../blog/">All posts</a>
+          </li>
+        
+      
+            
+          <li class="nav-item ">
+            <a class="nav-link" href="../../bindings/">All bindings</a>
+          </li>
+        
+      
+            
+          <li class="nav-item dropup">
+            <a class="nav-link dropdown-toggle" data-toggle="dropdown" href="../../contact/">Contact<span class="caret"></span></a>
+            <ul class="dropdown-menu" role="menu">
+            
+              <li class="nav-item ">
+                
+                  <a class="nav-link" href="https://github.com/getdnsapi/getdns/issues">Submit a bug report</a>
+                
+              </li>
+            
+              <li class="nav-item ">
+                
+                  <a class="nav-link" href="https://www.mailmanlists.net/">Mailing lists are hosted by MailmanLists</a>
+                
+              </li>
+            
+              <li class="nav-item ">
+                
+                  <a class="nav-link" href="https://lists.getdnsapi.net/mailman/listinfo/users">Subscribe to the users mailing-list</a>
+                
+              </li>
+            
+              <li class="nav-item ">
+                
+                  <a class="nav-link" href="mailto:team@getdnsapi.net">Email us: team@getdnsapi.net</a>
+                
+              </li>
+            
+            </ul>
+          </li>
+        
+      
+    </ul>
+    </div>
+  </div>
+</nav>
+
+  <script type=text/javascript src="../../static/gen/app.js?h=47d9634c" charset="utf-8"></script>
+</body>
+</html>
+

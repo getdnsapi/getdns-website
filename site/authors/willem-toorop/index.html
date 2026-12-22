@@ -1,0 +1,1293 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <!-- Required meta tags always come first -->
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
+  <meta http-equiv="x-ua-compatible" content="ie=edge">
+  <link rel="shortcut icon" type="image/x-icon" href="../../static/favicon.ico?h=e9ddf61d">
+  <!-- Generated CSS, including Bootstrap -->
+  <link rel="stylesheet" href="../../static/gen/styles.css?h=9d93e07a">
+  <!-- Other things -->
+  <link rel="stylesheet" href="../../static/pygments.css">
+  <title>Willem Toorop</title>
+</head>
+<body>
+  
+<nav class="navbar navbar-fixed-top navbar-default" role="navigation">
+  <div class="container">
+    <div class="navbar-header">
+      <button type="button" class="navbar-toggle" data-toggle="collapse" data-target="#top-navbar">
+        <span class="sr-only">Toggle navigation</span>
+        <span class="icon-bar"></span>
+        <span class="icon-bar"></span>
+        <span class="icon-bar"></span>
+      </button>
+      <a class="navbar-brand" href="../../"><img height="64" src="../../static/logo.svg" alt="getdns API"></a>
+    </div><!-- class="navbar-header" -->
+    <div id="top-navbar" class="navbar-collapse collapse">
+    <ul class="nav navbar-nav">
+          
+            
+          <li class="nav-item dropdown ">
+            <a class="nav-link dropdown-toggle" data-toggle="dropdown" href="../../quick-start/">Quick Start<span class="caret"></span></a>
+            <ul class="dropdown-menu" role="menu">
+            
+              <li class="nav-item ">
+                    
+                  <a class="nav-link" href="../../quick-start/cmake-quick-start/">cmake Quick Start</a>
+                
+              </li>
+            
+              <li class="nav-item ">
+                    
+                  <a class="nav-link" href="/blog/categories/basic">Basic examples</a>
+                
+              </li>
+            
+              <li class="nav-item ">
+                    
+                  <a class="nav-link" href="https://dnsprivacy.org/wiki/x/JYAT">Stubby</a>
+                
+              </li>
+            
+              <li class="nav-item ">
+                    
+                  <a class="nav-link" href="/blog/getdns_query">getdns_query</a>
+                
+              </li>
+            
+              <li class="nav-item ">
+                    
+                  <a class="nav-link" href="/blog/json-pointers">Enhanced getdns data access</a>
+                
+              </li>
+            
+            </ul>
+          </li>
+        
+      
+            
+          <li class="nav-item dropdown ">
+            <a class="nav-link dropdown-toggle" data-toggle="dropdown" href="../../documentation/">Documentation<span class="caret"></span></a>
+            <ul class="dropdown-menu" role="menu">
+            
+              <li class="nav-item ">
+                    
+                  <a class="nav-link" href="../../documentation/readme/">Readme</a>
+                
+              </li>
+            
+              <li class="nav-item ">
+                    
+                  <a class="nav-link" href="../../documentation/spec/">API Specification</a>
+                
+              </li>
+            
+              <li class="nav-item ">
+                    
+                  <a class="nav-link" href="../../documentation/manpages/">Manpages</a>
+                
+              </li>
+            
+              <li class="nav-item ">
+                    
+                  <a class="nav-link" href="/doxygen/">Doxygen documentation</a>
+                
+              </li>
+            
+              <li class="nav-item ">
+                    
+                  <a class="nav-link" href="https://getdns.readthedocs.org/">Python documentation</a>
+                
+              </li>
+            
+            </ul>
+          </li>
+        
+      
+            
+          <li class="nav-item ">
+            <a class="nav-link" href="../../presentations/">Presentations</a>
+          </li>
+        
+      
+            
+          <li class="nav-item ">
+            <a class="nav-link" href="../../releases/">Releases</a>
+          </li>
+        
+      
+    </ul>
+    
+      <!--
+      <div class="navbar-right hidequeryform">
+        <form class="navbar-form" method="POST">
+          <div class="input-group">
+            <input type="text" name="hostname" class="form-control" placeholder="Do a Query">
+          <span class="input-group-btn">
+            <button type="submit" class="btn btn-default"><span class="glyphicon glyphicon-search"></span></button>
+          </span>
+          </div>
+        </form>
+      </div>
+      -->
+    
+    </div><!-- class="navbar-collapse collapse" -->
+  </div><!-- class="container" -->
+</nav><!-- class="navbar navbar-fixed-top navbar-inverse" role="navigation" -->
+
+
+  <div class="container">
+    
+
+    <div class="row row-offcanvas row-offcanvas-right">
+
+      <div class="col-xs-12 col-sm-9">
+        <p class="pull-right visible-xs">
+          <button type="button" class="btn btn-primary btn-xs" data-toggle="offcanvas">Toggle nav</button>
+        </p>
+    
+        
+  
+  
+  
+  
+      
+  <div class="row">
+  <div class="col-lg-12 thing-header">
+    
+    <h1><span class="glyphicon glyphicon-user"></span> Willem Toorop</h1>
+    <img src="/static/gd-underline.svg">
+  </div>
+  </div>
+
+      <div class="row thing-row image-thing-row">
+        
+          <div class="col-xs-6 col-md-4 small-thing">
+            
+  
+      <a class="feature-img-link" href="
+  ../../presentations/living-on-the-edge-fosdem18/
+">
+      <div class="small-thing-header">
+        
+	  
+	  
+	    <img src="../../presentations/living-on-the-edge-fosdem18/living-on-the-edge-slide@224x144.png">
+	  
+        
+
+        <div class="small-thing-title">
+          <span class="glyphicon glyphicon-blackboard"></span>&nbsp;&nbsp;Living on the Edge
+        </div>
+      </div>
+      </a>
+      <span class="glyphicon glyphicon-calendar"></span>&nbsp;&nbsp;Sun 04 Feb 2018<br>
+
+    
+      <a href="https://fosdem.org/2018/schedule/track/dns/"><span class="glyphicon glyphicon-map-marker"></span>&nbsp;&nbsp;DNS devroom @ FOSDEM&#39;18</a>
+      
+        <a style="float: right" href="https://video.fosdem.org/2018/AW1.121/dns_living_on_the_edge.webm"><span class="glyphicon glyphicon-film"></span></a>
+      
+      <br>
+    
+    
+    
+      
+        
+        <a class="btn btn-default btn-xs tag" href="./"><span class="glyphicon glyphicon-user"></span>&nbsp;&nbsp;Willem Toorop</a>
+      
+    
+    
+      
+        
+        <a class="btn btn-default btn-xs tag" href="../../tags/end-2-endness/"><span class="glyphicon glyphicon-tag"></span>&nbsp;&nbsp;end-2-endness</a>
+      
+    
+
+    
+      <div class="small-teaser">
+        Greatly needed stub resolver capabilities for applications and systems with the getdns library
+      </div>
+    
+
+          </div>
+        
+          <div class="col-xs-6 col-md-4 small-thing">
+            
+  
+      <a class="feature-img-link" href="
+  ../../blog/KSK-rollover-impact-on-getdns/
+">
+      <div class="small-thing-header">
+        
+	  
+	  
+	    <img src="../../blog/KSK-rollover-impact-on-getdns/anchor@224x144.png">
+	  
+        
+
+        <div class="small-thing-title">
+          <span class="glyphicon glyphicon-pencil"></span>&nbsp;&nbsp;KSK rollover impact on getdns
+        </div>
+      </div>
+      </a>
+      <span class="glyphicon glyphicon-calendar"></span>&nbsp;&nbsp;Tue 12 Sep 2017<br>
+
+    
+    
+    
+      
+      <a class="btn btn-default btn-xs tag" href="./"><span class="glyphicon glyphicon-user"></span>&nbsp;&nbsp;Willem Toorop</a>
+    
+    
+    
+      
+        
+        <a class="btn btn-default btn-xs tag" href="../../tags/announcement/"><span class="glyphicon glyphicon-tag"></span>&nbsp;&nbsp;Announcement</a>
+      
+        
+        <a class="btn btn-default btn-xs tag" href="../../tags/zeroconf-dnssec/"><span class="glyphicon glyphicon-tag"></span>&nbsp;&nbsp;Zero config DNSSEC</a>
+      
+    
+
+    
+      <div class="small-teaser">
+        How does the upcoming root KSK impact getdns
+      </div>
+    
+
+          </div>
+        
+          <div class="col-xs-6 col-md-4 small-thing">
+            
+  
+      <a class="feature-img-link" href="
+  ../../presentations/hands-on-getdns-jcsa/
+">
+      <div class="small-thing-header">
+        
+	  
+	  
+	    <img src="../../presentations/hands-on-getdns-jcsa/hands-on-jcsa17@224x144.png">
+	  
+        
+
+        <div class="small-thing-title">
+          <span class="glyphicon glyphicon-blackboard"></span>&nbsp;&nbsp;Hands on getdns
+        </div>
+      </div>
+      </a>
+      <span class="glyphicon glyphicon-calendar"></span>&nbsp;&nbsp;Thu 06 Jul 2017<br>
+
+    
+      <a href="https://www.afnic.fr/en/about-afnic/news/general-news/10659/show/back-to-the-2017-edition-of-the-afnic-scientific-council-day.html"><span class="glyphicon glyphicon-map-marker"></span>&nbsp;&nbsp;JCSA17</a>
+      
+        <a style="float: right" href="https://youtu.be/V2vK-WF4JCQ"><span class="glyphicon glyphicon-film"></span></a>
+      
+      <br>
+    
+    
+    
+      
+        
+        <a class="btn btn-default btn-xs tag" href="../sara-dickinson/"><span class="glyphicon glyphicon-user"></span>&nbsp;&nbsp;Sara Dickinson</a>
+      
+        
+        <a class="btn btn-default btn-xs tag" href="./"><span class="glyphicon glyphicon-user"></span>&nbsp;&nbsp;Willem Toorop</a>
+      
+    
+    
+
+    
+      <div class="small-teaser">
+        Tutorial at the JCSA17 in Paris
+      </div>
+    
+
+          </div>
+        
+          <div class="col-xs-6 col-md-4 small-thing">
+            
+  
+      <a class="feature-img-link" href="
+  ../../presentations/the-importance-of-being-an-earnest-stub/
+">
+      <div class="small-thing-header">
+        
+	  
+	  
+	    <img src="../../presentations/the-importance-of-being-an-earnest-stub/handbag@224x144.jpg">
+	  
+        
+
+        <div class="small-thing-title">
+          <span class="glyphicon glyphicon-blackboard"></span>&nbsp;&nbsp;The Importance of Being an Earnest stub
+        </div>
+      </div>
+      </a>
+      <span class="glyphicon glyphicon-calendar"></span>&nbsp;&nbsp;Mon 15 May 2017<br>
+
+    
+      <a href="https://indico.dns-oarc.net/event/26/session/4/contribution/24"><span class="glyphicon glyphicon-map-marker"></span>&nbsp;&nbsp;DNS-OARC26</a>
+      
+        <a style="float: right" href="https://www.youtube.com/watch?v=hr_ziislx74&amp;t=6h59m12s"><span class="glyphicon glyphicon-film"></span></a>
+      
+      <br>
+    
+    
+    
+      
+        
+        <a class="btn btn-default btn-xs tag" href="./"><span class="glyphicon glyphicon-user"></span>&nbsp;&nbsp;Willem Toorop</a>
+      
+    
+    
+      
+        
+        <a class="btn btn-default btn-xs tag" href="../../tags/dns-privacy/"><span class="glyphicon glyphicon-tag"></span>&nbsp;&nbsp;DNS Privacy</a>
+      
+        
+        <a class="btn btn-default btn-xs tag" href="../../tags/stubby/"><span class="glyphicon glyphicon-tag"></span>&nbsp;&nbsp;Stubby</a>
+      
+        
+        <a class="btn btn-default btn-xs tag" href="../../tags/end-2-endness/"><span class="glyphicon glyphicon-tag"></span>&nbsp;&nbsp;end-2-endness</a>
+      
+    
+
+    
+      <div class="small-teaser">
+        Presentation at the DNS-OARC26 in Madrid
+      </div>
+    
+
+          </div>
+        
+          <div class="col-xs-6 col-md-4 small-thing">
+            
+  
+      <a class="feature-img-link" href="
+  ../../presentations/the-usability-challenge-for-dns-privacy-and-end-users/
+">
+      <div class="small-thing-header">
+        
+	  
+	  
+	    <img src="../../presentations/the-usability-challenge-for-dns-privacy-and-end-users/stubby-usec@224x144.png">
+	  
+        
+
+        <div class="small-thing-title">
+          <span class="glyphicon glyphicon-blackboard"></span>&nbsp;&nbsp;The Usability Challenge for DNS Privacy and End Users
+        </div>
+      </div>
+      </a>
+      <span class="glyphicon glyphicon-calendar"></span>&nbsp;&nbsp;Sun 26 Feb 2017<br>
+
+    
+      <a href="https://www.internetsociety.org/events/ndss-symposium/ndss-symposium-2017/dns-privacy-workshop-2017-programme"><span class="glyphicon glyphicon-map-marker"></span>&nbsp;&nbsp;NDSS2017</a>
+      
+      <br>
+    
+    
+    
+      
+        
+        <a class="btn btn-default btn-xs tag" href="../sara-dickinson/"><span class="glyphicon glyphicon-user"></span>&nbsp;&nbsp;Sara Dickinson</a>
+      
+        
+        <a class="btn btn-default btn-xs tag" href="./"><span class="glyphicon glyphicon-user"></span>&nbsp;&nbsp;Willem Toorop</a>
+      
+        
+        <a class="btn btn-default btn-xs tag" href="../allison-mankin/"><span class="glyphicon glyphicon-user"></span>&nbsp;&nbsp;Allison Mankin</a>
+      
+    
+    
+      
+        
+        <a class="btn btn-default btn-xs tag" href="../../tags/dns-privacy/"><span class="glyphicon glyphicon-tag"></span>&nbsp;&nbsp;DNS Privacy</a>
+      
+        
+        <a class="btn btn-default btn-xs tag" href="../../tags/stubby/"><span class="glyphicon glyphicon-tag"></span>&nbsp;&nbsp;Stubby</a>
+      
+    
+
+    
+      <div class="small-teaser">
+        The usability challenges for Stubby, presented at the NDSS2017
+      </div>
+    
+
+          </div>
+        
+          <div class="col-xs-6 col-md-4 small-thing">
+            
+  
+      <a class="feature-img-link" href="
+  ../../presentations/how-to-get-a-trustworthy-dns-privacy-enabling-recursive-resolver/
+">
+      <div class="small-thing-header">
+        
+	  
+	  
+	    <img src="../../presentations/how-to-get-a-trustworthy-dns-privacy-enabling-recursive-resolver/ndss2017@224x144.png">
+	  
+        
+
+        <div class="small-thing-title">
+          <span class="glyphicon glyphicon-blackboard"></span>&nbsp;&nbsp;How to get a trustworthy DNS Privacy enabling recursive resolver
+        </div>
+      </div>
+      </a>
+      <span class="glyphicon glyphicon-calendar"></span>&nbsp;&nbsp;Sun 26 Feb 2017<br>
+
+    
+      <a href="https://www.internetsociety.org/events/ndss-symposium/ndss-symposium-2017/dns-privacy-workshop-2017-programme"><span class="glyphicon glyphicon-map-marker"></span>&nbsp;&nbsp;NDSS2017</a>
+      
+      <br>
+    
+    
+    
+      
+        
+        <a class="btn btn-default btn-xs tag" href="./"><span class="glyphicon glyphicon-user"></span>&nbsp;&nbsp;Willem Toorop</a>
+      
+        
+        <a class="btn btn-default btn-xs tag" href="../benno-overeinder/"><span class="glyphicon glyphicon-user"></span>&nbsp;&nbsp;Benno Overeinder</a>
+      
+        
+        <a class="btn btn-default btn-xs tag" href="../melinda-shore/"><span class="glyphicon glyphicon-user"></span>&nbsp;&nbsp;Melinda Shore</a>
+      
+    
+    
+      
+        
+        <a class="btn btn-default btn-xs tag" href="../../tags/dns-privacy/"><span class="glyphicon glyphicon-tag"></span>&nbsp;&nbsp;DNS Privacy</a>
+      
+    
+
+    
+      <div class="small-teaser">
+        Analysis of authentication mechanisms for DNS Privacy enabling recursive resolvers, presented at the NDSS2017
+      </div>
+    
+
+          </div>
+        
+          <div class="col-xs-6 col-md-4 small-thing">
+            
+  
+      <a class="feature-img-link" href="
+  ../../blog/simple-lookup/
+">
+      <div class="small-thing-header">
+        
+	  
+	  
+	    <img src="../../blog/simple-lookup/telefonbog@224x144.jpg">
+	  
+        
+
+        <div class="small-thing-title">
+          <span class="glyphicon glyphicon-pencil"></span>&nbsp;&nbsp;How to do a simple query
+        </div>
+      </div>
+      </a>
+      <span class="glyphicon glyphicon-calendar"></span>&nbsp;&nbsp;Mon 16 Jan 2017<br>
+
+    
+    
+    
+      
+      <a class="btn btn-default btn-xs tag" href="./"><span class="glyphicon glyphicon-user"></span>&nbsp;&nbsp;Willem Toorop</a>
+    
+    
+    
+      
+        
+        <a class="btn btn-default btn-xs tag" href="../../tags/json-pointers/"><span class="glyphicon glyphicon-tag"></span>&nbsp;&nbsp;JSON Pointers</a>
+      
+    
+
+    
+      <div class="small-teaser">
+        Demo of doing an address lookup with getdns both synchronous and asynchronous
+      </div>
+    
+
+          </div>
+        
+          <div class="col-xs-6 col-md-4 small-thing">
+            
+  
+      <a class="feature-img-link" href="
+  ../../presentations/stubby/
+">
+      <div class="small-thing-header">
+        
+	  
+	  
+	    <img src="../../presentations/stubby/nanog68@224x144.png">
+	  
+        
+
+        <div class="small-thing-title">
+          <span class="glyphicon glyphicon-blackboard"></span>&nbsp;&nbsp;Stubby
+        </div>
+      </div>
+      </a>
+      <span class="glyphicon glyphicon-calendar"></span>&nbsp;&nbsp;Wed 19 Oct 2016<br>
+
+    
+      <a href="https://www.nanog.org/meetings/nanog68/home"><span class="glyphicon glyphicon-map-marker"></span>&nbsp;&nbsp;NANOG68</a>
+      
+        <a style="float: right" href="https://www.youtube.com/watch?v=lSgmoYDpyMI&amp;t=12m45s"><span class="glyphicon glyphicon-film"></span></a>
+      
+      <br>
+    
+    
+    
+      
+        
+        <a class="btn btn-default btn-xs tag" href="./"><span class="glyphicon glyphicon-user"></span>&nbsp;&nbsp;Willem Toorop</a>
+      
+    
+    
+      
+        
+        <a class="btn btn-default btn-xs tag" href="../../tags/stubby/"><span class="glyphicon glyphicon-tag"></span>&nbsp;&nbsp;Stubby</a>
+      
+    
+
+    
+      <div class="small-teaser">
+        Introducting Stubby at the NANOG68 in Dallas
+      </div>
+    
+
+          </div>
+        
+          <div class="col-xs-6 col-md-4 small-thing">
+            
+  
+      <a class="feature-img-link" href="
+  ../../presentations/ietf95-hackathon/
+">
+      <div class="small-thing-header">
+        
+	  
+	  
+	    <img src="../../presentations/ietf95-hackathon/tls-ext@224x144.png">
+	  
+        
+
+        <div class="small-thing-title">
+          <span class="glyphicon glyphicon-blackboard"></span>&nbsp;&nbsp;IETF95 Hackathon results
+        </div>
+      </div>
+      </a>
+      <span class="glyphicon glyphicon-calendar"></span>&nbsp;&nbsp;Sun 03 Apr 2016<br>
+
+    
+      <a href="https://ietf.org/hackathon/95-hackathon.html"><span class="glyphicon glyphicon-map-marker"></span>&nbsp;&nbsp;Hackathon @ IETF95</a>
+      
+        <a style="float: right" href="https://www.youtube.com/watch?v=51jCwJ9M_sw&amp;t=1h04m38s"><span class="glyphicon glyphicon-film"></span></a>
+      
+      <br>
+    
+    
+    
+      
+        
+        <a class="btn btn-default btn-xs tag" href="../dan-york/"><span class="glyphicon glyphicon-user"></span>&nbsp;&nbsp;Dan York</a>
+      
+        
+        <a class="btn btn-default btn-xs tag" href="../allison-mankin/"><span class="glyphicon glyphicon-user"></span>&nbsp;&nbsp;Allison Mankin</a>
+      
+        
+        <a class="btn btn-default btn-xs tag" href="../shumon-huque/"><span class="glyphicon glyphicon-user"></span>&nbsp;&nbsp;Shumon Huque</a>
+      
+        
+        <a class="btn btn-default btn-xs tag" href="./"><span class="glyphicon glyphicon-user"></span>&nbsp;&nbsp;Willem Toorop</a>
+      
+    
+    
+      
+        
+        <a class="btn btn-default btn-xs tag" href="../../tags/hackathon/"><span class="glyphicon glyphicon-tag"></span>&nbsp;&nbsp;Hackathon</a>
+      
+    
+
+    
+      <div class="small-teaser">
+        Overview of the DNS hackathon projects at the IETF95
+      </div>
+    
+
+          </div>
+        
+          <div class="col-xs-6 col-md-4 small-thing">
+            
+  
+      <a class="feature-img-link" href="
+  ../../presentations/how-we-are-developing-a-next-generation-dns-api-for-applications/
+">
+      <div class="small-thing-header">
+        
+	  
+	  
+	    <img src="../../presentations/how-we-are-developing-a-next-generation-dns-api-for-applications/oarc24@224x144.png">
+	  
+        
+
+        <div class="small-thing-title">
+          <span class="glyphicon glyphicon-blackboard"></span>&nbsp;&nbsp;How we are developing a next generation DNS API for applications
+        </div>
+      </div>
+      </a>
+      <span class="glyphicon glyphicon-calendar"></span>&nbsp;&nbsp;Thu 31 Mar 2016<br>
+
+    
+      <a href="https://indico.dns-oarc.net/event/22/session/8/contribution/19"><span class="glyphicon glyphicon-map-marker"></span>&nbsp;&nbsp;DNS-OARC24</a>
+      
+        <a style="float: right" href="https://www.youtube.com/watch?v=lKFctDUFY0U&amp;t=1h24m0s"><span class="glyphicon glyphicon-film"></span></a>
+      
+      <br>
+    
+    
+    
+      
+        
+        <a class="btn btn-default btn-xs tag" href="../sara-dickinson/"><span class="glyphicon glyphicon-user"></span>&nbsp;&nbsp;Sara Dickinson</a>
+      
+        
+        <a class="btn btn-default btn-xs tag" href="./"><span class="glyphicon glyphicon-user"></span>&nbsp;&nbsp;Willem Toorop</a>
+      
+    
+    
+
+    
+      <div class="small-teaser">
+        Presentation at the DNS-OARC24 in Buenos Aires
+      </div>
+    
+
+          </div>
+        
+          <div class="col-xs-6 col-md-4 small-thing">
+            
+  
+      <a class="feature-img-link" href="
+  ../../presentations/dnssec-for-legacy-applications-2015-11-19/
+">
+      <div class="small-thing-header">
+        
+	  
+	  
+	    <img src="../../presentations/dnssec-for-legacy-applications-2015-11-19/legacy-01@224x144.png">
+	  
+        
+
+        <div class="small-thing-title">
+          <span class="glyphicon glyphicon-blackboard"></span>&nbsp;&nbsp;DNSSEC for Legacy Applications
+        </div>
+      </div>
+      </a>
+      <span class="glyphicon glyphicon-calendar"></span>&nbsp;&nbsp;Thu 19 Nov 2015<br>
+
+    
+      <a href="https://ripe71.ripe.net/programme/meeting-plan/dns-wg/#thu2"><span class="glyphicon glyphicon-map-marker"></span>&nbsp;&nbsp;DNS-WG @ RIPE71</a>
+      
+        <a style="float: right" href="https://ripe71.ripe.net/archives/video/1221"><span class="glyphicon glyphicon-film"></span></a>
+      
+      <br>
+    
+    
+    
+      
+        
+        <a class="btn btn-default btn-xs tag" href="./"><span class="glyphicon glyphicon-user"></span>&nbsp;&nbsp;Willem Toorop</a>
+      
+    
+    
+
+    
+      <div class="small-teaser">
+        Presentation about an experimental nsswitch getdns component.
+      </div>
+    
+
+          </div>
+        
+          <div class="col-xs-6 col-md-4 small-thing">
+            
+  
+      <a class="feature-img-link" href="
+  ../../presentations/getdns-a-new-stub-resolver/
+">
+      <div class="small-thing-header">
+        
+	  
+	  
+	    <img src="../../presentations/getdns-a-new-stub-resolver/vbsdcon@224x144.jpg">
+	  
+        
+
+        <div class="small-thing-title">
+          <span class="glyphicon glyphicon-blackboard"></span>&nbsp;&nbsp;getdns - A new stub resolver
+        </div>
+      </div>
+      </a>
+      <span class="glyphicon glyphicon-calendar"></span>&nbsp;&nbsp;Sun 13 Sep 2015<br>
+
+    
+      <a href="https://www.verisign.com/en_US/internet-technology-news/verisign-events/vbsdcon/index.xhtml"><span class="glyphicon glyphicon-map-marker"></span>&nbsp;&nbsp;vBSDcon 2015</a>
+      
+        <a style="float: right" href="https://www.youtube.com/watch?v=73M7h56Dsas"><span class="glyphicon glyphicon-film"></span></a>
+      
+      <br>
+    
+    
+    
+      
+        
+        <a class="btn btn-default btn-xs tag" href="./"><span class="glyphicon glyphicon-user"></span>&nbsp;&nbsp;Willem Toorop</a>
+      
+    
+    
+
+    
+      <div class="small-teaser">
+        Very complete overview presentation at te vBSDcon 2015 in Reston
+      </div>
+    
+
+          </div>
+        
+          <div class="col-xs-6 col-md-4 small-thing">
+            
+  
+      <a class="feature-img-link" href="
+  ../../presentations/getdns-api-implementation-2015-05-14/
+">
+      <div class="small-thing-header">
+        
+	  
+	  
+	    <img src="../../presentations/getdns-api-implementation-2015-05-14/tnw-team@224x144.png">
+	  
+        
+
+        <div class="small-thing-title">
+          <span class="glyphicon glyphicon-blackboard"></span>&nbsp;&nbsp;getdns API implementation
+        </div>
+      </div>
+      </a>
+      <span class="glyphicon glyphicon-calendar"></span>&nbsp;&nbsp;Thu 14 May 2015<br>
+
+    
+      <a href="https://ripe70.ripe.net/programme/meeting-plan/os-wg/"><span class="glyphicon glyphicon-map-marker"></span>&nbsp;&nbsp;OS-WG @ RIPE70</a>
+      
+        <a style="float: right" href="https://ripe70.ripe.net/archives/video/98/"><span class="glyphicon glyphicon-film"></span></a>
+      
+      <br>
+    
+    
+    
+      
+        
+        <a class="btn btn-default btn-xs tag" href="./"><span class="glyphicon glyphicon-user"></span>&nbsp;&nbsp;Willem Toorop</a>
+      
+    
+    
+
+    
+      <div class="small-teaser">
+        Presentation in the Open Source Working Group at RIPE70 in Amsterdam
+      </div>
+    
+
+          </div>
+        
+          <div class="col-xs-6 col-md-4 small-thing">
+            
+  
+      <a class="feature-img-link" href="
+  ../../presentations/getdns-api-poster/
+">
+      <div class="small-thing-header">
+        
+	  
+	  
+	    <img src="../../presentations/getdns-api-poster/willem-demoing@224x144.jpg">
+	  
+        
+
+        <div class="small-thing-title">
+          <span class="glyphicon glyphicon-blackboard"></span>&nbsp;&nbsp;getdns API
+        </div>
+      </div>
+      </a>
+      <span class="glyphicon glyphicon-calendar"></span>&nbsp;&nbsp;Thu 26 Mar 2015<br>
+
+    
+      <a href="http://www.ietf.org/meeting/92/index.html"><span class="glyphicon glyphicon-map-marker"></span>&nbsp;&nbsp;Bits-n-Bites @ IETF92</a>
+      
+      <br>
+    
+    
+    
+      
+        
+        <a class="btn btn-default btn-xs tag" href="../sara-dickinson/"><span class="glyphicon glyphicon-user"></span>&nbsp;&nbsp;Sara Dickinson</a>
+      
+        
+        <a class="btn btn-default btn-xs tag" href="../gowri-visweswaran/"><span class="glyphicon glyphicon-user"></span>&nbsp;&nbsp;Gowri Visweswaran</a>
+      
+        
+        <a class="btn btn-default btn-xs tag" href="./"><span class="glyphicon glyphicon-user"></span>&nbsp;&nbsp;Willem Toorop</a>
+      
+    
+    
+
+    
+      <div class="small-teaser">
+        Poster presentation at the Bits-n-Bites of the IETF92
+      </div>
+    
+
+          </div>
+        
+          <div class="col-xs-6 col-md-4 small-thing">
+            
+  
+      <a class="feature-img-link" href="
+  ../../presentations/dnssec-via-a-new-stub-resolver/
+">
+      <div class="small-thing-header">
+        
+	  
+	  
+	    <img src="../../presentations/dnssec-via-a-new-stub-resolver/oscon-still@224x144.jpg">
+	  
+        
+
+        <div class="small-thing-title">
+          <span class="glyphicon glyphicon-blackboard"></span>&nbsp;&nbsp;DNSSEC via a New Stub Resolver
+        </div>
+      </div>
+      </a>
+      <span class="glyphicon glyphicon-calendar"></span>&nbsp;&nbsp;Thu 24 Jul 2014<br>
+
+    
+      <a href="http://conferences.oreilly.com/oscon/oscon2014/public/schedule/detail/34610"><span class="glyphicon glyphicon-map-marker"></span>&nbsp;&nbsp;OSCON2014</a>
+      
+        <a style="float: right" href="/videos/353_dnssec_via_a_new_stub_resolver_allison_mankin_willem_toorop_neel_goyal_and_glen_wiley.mp4"><span class="glyphicon glyphicon-film"></span></a>
+      
+      <br>
+    
+    
+    
+      
+        
+        <a class="btn btn-default btn-xs tag" href="../allison-mankin/"><span class="glyphicon glyphicon-user"></span>&nbsp;&nbsp;Allison Mankin</a>
+      
+        
+        <a class="btn btn-default btn-xs tag" href="./"><span class="glyphicon glyphicon-user"></span>&nbsp;&nbsp;Willem Toorop</a>
+      
+        
+        <a class="btn btn-default btn-xs tag" href="../neel-goyal/"><span class="glyphicon glyphicon-user"></span>&nbsp;&nbsp;Neel Goyal</a>
+      
+        
+        <a class="btn btn-default btn-xs tag" href="../glen-wiley/"><span class="glyphicon glyphicon-user"></span>&nbsp;&nbsp;Glen Wiley</a>
+      
+    
+    
+
+    
+      <div class="small-teaser">
+        Presentation at the OSCON 2014 in Portland
+      </div>
+    
+
+          </div>
+        
+          <div class="col-xs-6 col-md-4 small-thing">
+            
+  
+      <a class="feature-img-link" href="
+  ../../presentations/getdns-api-implementation-2014-06-25/
+">
+      <div class="small-thing-header">
+        
+	  
+	  
+	    <img src="../../presentations/getdns-api-implementation-2014-06-25/stub-mode@224x144.png">
+	  
+        
+
+        <div class="small-thing-title">
+          <span class="glyphicon glyphicon-blackboard"></span>&nbsp;&nbsp;getdns API implementation
+        </div>
+      </div>
+      </a>
+      <span class="glyphicon glyphicon-calendar"></span>&nbsp;&nbsp;Wed 25 Jun 2014<br>
+
+    
+      <a href="https://london50.icann.org/en/schedule/wed-dnssec"><span class="glyphicon glyphicon-map-marker"></span>&nbsp;&nbsp;DNSSEC-WS @ ICANN50</a>
+      
+        <a style="float: right" href="https://london50.icann.org/en/schedule/wed-dnssec/ac-dnssec-25jun14-en"><span class="glyphicon glyphicon-film"></span></a>
+      
+      <br>
+    
+    
+    
+      
+        
+        <a class="btn btn-default btn-xs tag" href="./"><span class="glyphicon glyphicon-user"></span>&nbsp;&nbsp;Willem Toorop</a>
+      
+    
+    
+
+    
+      <div class="small-teaser">
+        Presentation at the DNSSEC Workshop at ICANN50 in London
+      </div>
+    
+
+          </div>
+        
+          <div class="col-xs-6 col-md-4 small-thing">
+            
+  
+      <a class="feature-img-link" href="
+  ../../presentations/getdns-api-implementation-2014-05-14/
+">
+      <div class="small-thing-header">
+        
+	  
+	  
+	    <img src="../../presentations/getdns-api-implementation-2014-05-14/namenshame@224x144.png">
+	  
+        
+
+        <div class="small-thing-title">
+          <span class="glyphicon glyphicon-blackboard"></span>&nbsp;&nbsp;getdns API implementation
+        </div>
+      </div>
+      </a>
+      <span class="glyphicon glyphicon-calendar"></span>&nbsp;&nbsp;Wed 14 May 2014<br>
+
+    
+      <a href="https://ripe68.ripe.net/programme/meeting-plan/os-wg/"><span class="glyphicon glyphicon-map-marker"></span>&nbsp;&nbsp;OS-WG @ RIPE68</a>
+      
+        <a style="float: right" href="https://ripe68.ripe.net/archives/video/156/"><span class="glyphicon glyphicon-film"></span></a>
+      
+      <br>
+    
+    
+    
+      
+        
+        <a class="btn btn-default btn-xs tag" href="./"><span class="glyphicon glyphicon-user"></span>&nbsp;&nbsp;Willem Toorop</a>
+      
+    
+    
+
+    
+      <div class="small-teaser">
+        Lightning talk at the Open Source Working Group at RIPE 68 in Warsaw
+      </div>
+    
+
+          </div>
+        
+          <div class="col-xs-6 col-md-4 small-thing">
+            
+  
+      <a class="feature-img-link" href="
+  ../../presentations/getdns-api-implementation/
+">
+      <div class="small-thing-header">
+        
+	  
+	  
+	    <img src="../../presentations/getdns-api-implementation/access@224x144.jpg">
+	  
+        
+
+        <div class="small-thing-title">
+          <span class="glyphicon glyphicon-blackboard"></span>&nbsp;&nbsp;getdns API implementation
+        </div>
+      </div>
+      </a>
+      <span class="glyphicon glyphicon-calendar"></span>&nbsp;&nbsp;Sun 11 May 2014<br>
+
+    
+      <a href="https://indico.dns-oarc.net//conferenceDisplay.py?confId=19"><span class="glyphicon glyphicon-map-marker"></span>&nbsp;&nbsp;DNS-OARC 2014 Spring-WS</a>
+      
+        <a style="float: right" href="https://indico.dns-oarc.net//getFile.py/access?resId=2&amp;materialId=1&amp;confId=19"><span class="glyphicon glyphicon-film"></span></a>
+      
+      <br>
+    
+    
+    
+      
+        
+        <a class="btn btn-default btn-xs tag" href="./"><span class="glyphicon glyphicon-user"></span>&nbsp;&nbsp;Willem Toorop</a>
+      
+    
+    
+
+    
+      <div class="small-teaser">
+        Presentation at the DNS-OARC Spring Workshop in Warsaw
+      </div>
+    
+
+          </div>
+        
+      </div>
+
+  
+
+
+
+      </div><!-- class="col-xs-12 col-sm-9" -->
+
+      <div class="col-xs-6 col-sm-3 sidebar-offcanvas" id="sidebar" role="navigation">
+	
+	<div class="panel panel-query hidequeryresult">
+	  <div class="panel-heading"><b>Query result</b></div>
+	  <div class="panel-body">
+	    QUERYSMALL
+	  </div>
+	</div>
+	
+        
+  <div class="panel panel-default">
+    <div class="panel-heading">
+      <h1 class="panel-title"><a href="../"><span class="glyphicon glyphicon-user"></span>&nbsp;&nbsp;Authors</a></h1>
+    </div>
+    <div class="panel-body">
+      
+  
+    
+    <a href="../benno-overeinder/" class="btn btn-default tag btn-xs">
+      <span class="glyphicon glyphicon-user"></span> Benno Overeinder&nbsp;
+      <span class="badge">
+  
+  6
+</span>
+    </a>
+
+    
+  
+    
+    <a href="../neel-goyal/" class="btn btn-default tag btn-xs">
+      <span class="glyphicon glyphicon-user"></span> Neel Goyal&nbsp;
+      <span class="badge">
+  
+  1
+</span>
+    </a>
+
+    
+  
+    
+    <a href="../sara-dickinson/" class="btn btn-default tag btn-xs">
+      <span class="glyphicon glyphicon-user"></span> Sara Dickinson&nbsp;
+      <span class="badge">
+  
+  13
+</span>
+    </a>
+
+    
+  
+    
+    <a href="../allison-mankin/" class="btn btn-default tag btn-xs">
+      <span class="glyphicon glyphicon-user"></span> Allison Mankin&nbsp;
+      <span class="badge">
+  
+  6
+</span>
+    </a>
+
+    
+  
+    
+    <a href="../melinda-shore/" class="btn btn-default tag btn-xs">
+      <span class="glyphicon glyphicon-user"></span> Melinda Shore&nbsp;
+      <span class="badge">
+  
+  3
+</span>
+    </a>
+
+    
+  
+    
+    <a href="../gowri-visweswaran/" class="btn btn-default tag btn-xs">
+      <span class="glyphicon glyphicon-user"></span> Gowri Visweswaran&nbsp;
+      <span class="badge">
+  
+  1
+</span>
+    </a>
+
+    
+  
+    
+    <a href="../iain-learmonth/" class="btn btn-default tag btn-xs">
+      <span class="glyphicon glyphicon-user"></span> Iain Learmonth&nbsp;
+      <span class="badge">
+  
+  1
+</span>
+    </a>
+
+    
+  
+    
+    <a href="./" class="btn btn-primary tag btn-xs">
+      <span class="glyphicon glyphicon-user"></span> Willem Toorop&nbsp;
+      <span class="badge">
+  
+  18
+</span>
+    </a>
+
+    
+  
+    
+    <a href="../dan-york/" class="btn btn-default tag btn-xs">
+      <span class="glyphicon glyphicon-user"></span> Dan York&nbsp;
+      <span class="badge">
+  
+  1
+</span>
+    </a>
+
+    
+  
+    
+    <a href="../wouter-wijngaards/" class="btn btn-default tag btn-xs">
+      <span class="glyphicon glyphicon-user"></span> Wouter Wijngaards&nbsp;
+      <span class="badge">
+  
+  0
+</span>
+    </a>
+
+    
+  
+    
+    <a href="../glen-wiley/" class="btn btn-default tag btn-xs">
+      <span class="glyphicon glyphicon-user"></span> Glen Wiley&nbsp;
+      <span class="badge">
+  
+  2
+</span>
+    </a>
+
+    
+  
+    
+    <a href="../shumon-huque/" class="btn btn-default tag btn-xs">
+      <span class="glyphicon glyphicon-user"></span> Shumon Huque&nbsp;
+      <span class="badge">
+  
+  2
+</span>
+    </a>
+
+    
+  
+
+    </div>
+  </div>
+
+
+      </div><!-- class="col-xs-6 col-sm-3 sidebar-offcanvas" id="sidebar" -->
+
+    </div><!-- class="row row-offcanvas row-offcanvas-right" -->
+    
+  </div><!-- class="container" -->
+  
+<nav class="navbar navbar-default navbar-static-bottom">
+  <div class="container">
+    <div class="navbar-header">
+      <button type="button" class="navbar-toggle collapsed" data-toggle="collapse" data-target="#bottom-navbar">
+        <span class="sr-only">Toggle navigation</span>
+        <span class="icon-bar"></span>
+        <span class="icon-bar"></span>
+        <span class="icon-bar"></span>
+      </button>
+    </div>
+    <div id="bottom-navbar" class="navbar-collapse collapse">
+    <div class="navbar-left social-bar">
+       <a href="https://github.com/getdnsapi/getdns"><img src="/static/github.png"></a>
+       <a href="https://repology.org/metapackage/getdns/versions"><img src="/static/repology.png"></a>
+       <a href="https://twitter.com/getdnsapi"><img src="/static/twitter.png"></a>
+       <a href="mailto:team@getdnsapi.net"><img src="/static/at.png"></a>
+    </div>
+    <p class="navbar-text navbar-right">&copy; Copyright 2017 by the <a class="navbar-link" href="mailto:team@getdnsapi.net">getdns team</a>.</p>
+    <ul class="nav navbar-nav navbar-right">
+          
+            
+          <li class="nav-item ">
+            <a class="nav-link" href="../../blog/">All posts</a>
+          </li>
+        
+      
+            
+          <li class="nav-item ">
+            <a class="nav-link" href="../../bindings/">All bindings</a>
+          </li>
+        
+      
+            
+          <li class="nav-item dropup">
+            <a class="nav-link dropdown-toggle" data-toggle="dropdown" href="../../contact/">Contact<span class="caret"></span></a>
+            <ul class="dropdown-menu" role="menu">
+            
+              <li class="nav-item ">
+                
+                  <a class="nav-link" href="https://github.com/getdnsapi/getdns/issues">Submit a bug report</a>
+                
+              </li>
+            
+              <li class="nav-item ">
+                
+                  <a class="nav-link" href="https://www.mailmanlists.net/">Mailing lists are hosted by MailmanLists</a>
+                
+              </li>
+            
+              <li class="nav-item ">
+                
+                  <a class="nav-link" href="https://lists.getdnsapi.net/mailman/listinfo/users">Subscribe to the users mailing-list</a>
+                
+              </li>
+            
+              <li class="nav-item ">
+                
+                  <a class="nav-link" href="mailto:team@getdnsapi.net">Email us: team@getdnsapi.net</a>
+                
+              </li>
+            
+            </ul>
+          </li>
+        
+      
+    </ul>
+    </div>
+  </div>
+</nav>
+
+  <script type=text/javascript src="../../static/gen/app.js?h=47d9634c" charset="utf-8"></script>
+</body>
+</html>
+
