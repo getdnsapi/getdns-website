@@ -3,7 +3,7 @@ Whilst we do not plan any future releases, we will continue to try to answer new
 If anyone is interested in maintaining this project in the future please contact [adopting@getdnsapi.net](adopting@getdnsapi.net) for more information.
 
 Encrypted DNS transports are now natively supported on Windows and macOS, by systemd and on most mobile platforms.
-For more details on how to configure encrypted DNS on these platforms see for example this [guide](https://blog.pwnsy.com/encrypted-dns-guide).
+For more information on everything encrypted DNS see: [dnsprivacy.org.](https://dnsprivacy.org/)
 
 # getdns-website
 
